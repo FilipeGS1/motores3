@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29f66c5c7adb46bf8c5c6de8168f644c, type: 3}
+  m_Name: Robo_Capri
+  m_EditorClassIdentifier: 
+  displayName: Capri
+  description: 'Equilibrado: bom e sem fraquezas.'
+  primaryColor: {r: 0.4433962, g: 0, b: 0.022762528, a: 1}
+  secondaryColor: {r: 0.5524682, g: 1, b: 0, a: 1}
+  primaryColorName: vermelho
+  secondaryColorName: Lima
+  size: 1
+  moveSpeed: 5
+  pushForce: 1
+  resistance: 1
+  cooldown: 2
+  pushRange: 3
